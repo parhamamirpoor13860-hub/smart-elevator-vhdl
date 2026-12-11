@@ -1,0 +1,8 @@
+.agents/
+scripts/generate_report.py
+scripts/__pycache__/
+*.py
+*.pyc
+__pycache__/
+sim/
+*.zip
